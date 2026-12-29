@@ -1,0 +1,5 @@
+asset_small_bin.asm
+asset_panel_bin.asm
+asset_world_nxp.asm
+view.c
+start.c

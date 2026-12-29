@@ -1,0 +1,16 @@
+# The cup, with two new draws. NEXT_TEXT=21,25,31 prints its pages.
+put $NEXT/MatchDayII.nex /matchday/MatchDayII.nex
+put $NEXT/md.dsk /matchday/md.dsk
+autostart CD "/matchday"
+autostart MOVE "md.dsk" TO "Matchday 2.dsk"
+autostart .nexload MatchDayII.nex
+seconds 40
+timeout 120
+key 18 zzz
+key 20 {ENTER}
+key 22 zz
+key 23 {ENTER}
+key 25 {ENTER}
+key 27 z
+key 28 {ENTER}
+key 30 {ENTER}

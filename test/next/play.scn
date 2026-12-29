@@ -1,0 +1,18 @@
+# A match of 40 seconds, with the computer on both sides.
+put $NEXT/MatchDayII.nex /matchday/MatchDayII.nex
+put $NEXT/md.dsk /matchday/md.dsk
+autostart CD "/matchday"
+autostart MOVE "md.dsk" TO "Matchday 2.dsk"
+autostart .nexload MatchDayII.nex
+seconds 69
+timeout 140
+key 24.5 {ENTER}
+key 26.5 {ENTER}
+key 29 {SPACE}
+key 34 {SPACE}
+key 39 {SPACE}
+key 44 {SPACE}
+key 49 {SPACE}
+key 54 {SPACE}
+key 59 {SPACE}
+key 64 {SPACE}
