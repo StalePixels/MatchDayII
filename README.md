@@ -4,6 +4,16 @@ The football game of 1987 for the ZX Spectrum, by Jon Ritman and Bernie Drummond
 
 <img src="docs/screenshots/goal.png" width="256" height="192" alt="A goalkeeper waits in front of his goal, with players of both teams around the ball"> <img src="docs/screenshots/play.png" width="256" height="192" alt="Players of both teams run for the ball"> <img src="docs/screenshots/menu.png" width="256" height="192" alt="The menu, with the ground in the evening behind it">
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Match Day II Enhancer](https://spun.nextbestnetwork.com/catalogue/fu9prj). On a Next with SPUN:
+
+```
+.spun get fu9prj
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/fu9prj/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/match_day_ii](https://www.stalepixels.com/dev/spooge/match_day_ii/).
+
 ## What you need
 
 - A ZX Spectrum Next, with 1 MB or 2 MB.
